@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-navy: #0f2942;
+  --color-navy-dark: #091929;
+  --color-navy-light: #163756;
+  --color-tealcorp: #0f766e;
+  --color-tealcorp-light: #14b8a6;
+  --color-tealcorp-pale: #ccfbf1;
+  --color-warnamber: #d97706;
+  --color-warnamber-light: #fef3c7;
+  --color-floodred: #991b1b;
+  --color-floodred-light: #fee2e2;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: #f1f5f9;
+    color: #0f172a;
+    overscroll-behavior-y: contain;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+
+.table-scroll {
+  overflow-x: auto;
+  max-height: 540px;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.pama-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.78rem;
+}
+
+.pama-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: #0f2942;
+  color: #f8fafc;
+  font-weight: 600;
+  padding: 0.625rem 0.75rem;
+  text-align: left;
+  white-space: nowrap;
+  border-bottom: 2px solid #0f766e;
+}
+
+.pama-table tbody td {
+  padding: 0.575rem 0.75rem;
+  border-bottom: 1px solid #e2e8f0;
+  vertical-align: middle;
+}
+
+.pama-table tbody tr:hover {
+  background-color: #f8fafc;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .table-scroll {
+    max-height: none !important;
+    overflow: visible !important;
+  }
+}

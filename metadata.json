@@ -1,0 +1,6 @@
+{
+  "name": "PAMA Dewatering Control",
+  "description": "Aplikasi Android (PWA) & Dashboard Kontrol Dewatering PAMA offline-ready untuk monitoring Sump, Curah Hujan BMKG, Outer Drainage OCI, Catchment Area & Cost, Water Pump, Mud Handling, dan Settling Pond.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
